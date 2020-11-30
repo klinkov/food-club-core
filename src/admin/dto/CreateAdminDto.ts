@@ -1,4 +1,4 @@
-import { IsString } from "class-validator";
+import { IsString, IsEmail } from "class-validator";
 
 export class CreateAdminDto {
     @IsString()
@@ -7,8 +7,8 @@ export class CreateAdminDto {
     @IsString()
     lastName: string;
 
-    @IsString()
-    phoneNumber: string;
+    @IsEmail()
+    email: string;
 
     @IsString()
     password: string;

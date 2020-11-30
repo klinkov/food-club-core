@@ -12,7 +12,7 @@ export class Admin {
     lastName: string;
 
     @Column()
-    phoneNumber: string;
+    email: string;
 
     @Column()
     password: string;

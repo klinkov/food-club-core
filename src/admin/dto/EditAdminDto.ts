@@ -1,4 +1,4 @@
-import { IsString, IsOptional, IsNumber } from "class-validator";
+import { IsString, IsOptional, IsNumber, IsEmail } from "class-validator";
 
 export class EditAdminDto {
     @IsNumber()
@@ -12,9 +12,9 @@ export class EditAdminDto {
     @IsString()
     lastName: string;
 
-    @IsOptional()
+    @IsEmail()
     @IsString()
-    phoneNumber: string;
+    email: string;
 
     @IsOptional()
     @IsString()

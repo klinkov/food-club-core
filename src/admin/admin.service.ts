@@ -5,6 +5,7 @@ import { Admin } from './admin.entity';
 import { CreateAdminDto } from './dto/CreateAdminDto';
 import { getPasswordHash } from '../core/utils';
 import { EditAdminDto } from './dto/EditAdminDto';
+import { ValidateAdminDto } from './dto/ValidateAdminDto';
 
 
 @Injectable()
@@ -12,14 +13,28 @@ export class AdminService {
     constructor(
         @InjectRepository(Admin)
         private adminRepository: Repository<Admin>,
-    ) { }
+    ) {
+        this.init();
+    }
+
+    async init() {
+        const adminCount = await this.adminRepository.count();
+        if (!adminCount) {
+            this.create({
+                firstName: 'Admin',
+                lastName: 'Admin',
+                email: 'admin@admin.com',
+                password: 'admin123'
+            });
+        }
+    }
 
     create(data: CreateAdminDto): Promise<Admin> {
         const admin = new Admin();
         admin.firstName = data.firstName;
         admin.lastName = data.lastName;
         admin.password = getPasswordHash(data.password);
-        admin.phoneNumber = data.phoneNumber;
+        admin.email = data.email;
         return this.adminRepository.save(admin);
     }
 
@@ -35,5 +50,10 @@ export class AdminService {
 
     getOne(where: any): Promise<Admin> {
         return this.adminRepository.findOne(where);
+    }
+
+    async validate(data: ValidateAdminDto): Promise<boolean> {
+        const admin = await this.adminRepository.findOne({ email: data.email });
+        return admin.password === getPasswordHash(data.password);
     }
 }

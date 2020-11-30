@@ -1,4 +1,5 @@
 import { Entity, Column, PrimaryGeneratedColumn, ManyToOne } from 'typeorm';
+import { Exclude } from 'class-transformer';
 import { Brand } from 'src/brand/brand.entity';
 
 @Entity()
@@ -18,6 +19,7 @@ export class Manager {
     @Column()
     email: string;
 
+    @Exclude()
     @Column()
     password: string;
 
