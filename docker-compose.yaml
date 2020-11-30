@@ -1,0 +1,20 @@
+version: '2'
+
+services:
+    mongodb:
+        image: mongo:latest
+        ports:
+            - "27017:27017"
+    
+    postgres:
+        image: 'postgres:9.5.3'
+        ports:
+        - '127.0.0.1:5432:5432'
+    
+    redis:
+        image: 'redis:3.2.0'
+        ports:
+            - '127.0.0.1:6379:6379'
+
+volumes:
+  mongodb:
