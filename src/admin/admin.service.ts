@@ -1,11 +1,10 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Repository } from 'typeorm';
+import { Repository, DeleteResult } from 'typeorm';
 import { Admin } from './admin.entity';
 import { CreateAdminDto } from './dto/CreateAdminDto';
 import { getPasswordHash } from '../core/utils';
 import { EditAdminDto } from './dto/EditAdminDto';
-import { ValidateAdminDto } from './dto/ValidateAdminDto';
 
 
 @Injectable()
@@ -52,8 +51,11 @@ export class AdminService {
         return this.adminRepository.findOne(where);
     }
 
-    async validate(data: ValidateAdminDto): Promise<boolean> {
-        const admin = await this.adminRepository.findOne({ email: data.email });
-        return admin.password === getPasswordHash(data.password);
+    validate(admin: Admin, password: string): boolean {
+        return admin.password === getPasswordHash(password);
+    }
+
+    remove(id: number): Promise<DeleteResult> {
+        return this.adminRepository.delete({ id });
     }
 }

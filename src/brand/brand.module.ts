@@ -3,9 +3,10 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { BrandController } from './brand.controller';
 import { BrandService } from './brand.service';
 import { Brand } from './brand.entity';
+import { ManagerModule } from '../manager/manager.module';
 
 @Module({
-  imports: [TypeOrmModule.forFeature([Brand])],
+  imports: [TypeOrmModule.forFeature([Brand]), ManagerModule],
   controllers: [BrandController],
   providers: [BrandService]
 })

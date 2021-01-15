@@ -1,5 +1,6 @@
 import { Entity, Column, PrimaryGeneratedColumn, OneToMany } from 'typeorm';
 import { Region } from './region.entity'
+import { Place } from '../../place/place.entity';
 
 @Entity()
 export class Country {
@@ -14,5 +15,11 @@ export class Country {
         d => d.country,
     )
     regions: Region[];
+
+    @OneToMany(
+        () => Place,
+        d => d.countries,
+    )
+    places: Region[];
 }
 

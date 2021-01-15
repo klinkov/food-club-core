@@ -1,34 +1,44 @@
-import { Controller } from '@nestjs/common';
+import { Controller, UsePipes, ValidationPipe } from '@nestjs/common';
 import { MessagePattern } from '@nestjs/microservices';
 import { BrandService } from './brand.service';
-import { CreateBrandDto } from './dto/CreateBrandDto';
 import { Brand } from './brand.entity';
+import { ManagerService } from '../manager/manager.service';
+import { CreateBrandDto } from './dto/CreateBrandDto';
 import { EditBrandDto } from './dto/EditBrandDto';
+import { IBrandWhereGetParams } from './interfaces/IBrandWhereParams';
 
-@Controller('brand')
+
+@UsePipes(new ValidationPipe())
+@Controller()
 export class BrandController {
 
-    constructor(private brandService: BrandService) { }
+    constructor(
+        private brandService: BrandService,
+        private managerService: ManagerService) { }
 
-    @MessagePattern('brand-create')
-    create(data: CreateBrandDto): Promise<Brand> {
-        return this.brandService.create(data);
+    @MessagePattern({ cmd: 'brand-create' })
+    async create(data: CreateBrandDto): Promise<Brand> {
+        const brand = await this.brandService.create(data);
+        await this.managerService.edit({
+            id: data.managerId,
+            brandId: brand.id
+        });
+        return brand;
     }
 
-    @MessagePattern('brand-edit')
+    @MessagePattern({ cmd: 'brand-edit' })
     edit(data: EditBrandDto): Promise<Brand> {
         return this.brandService.edit(data);
     }
 
-    @MessagePattern('brand-list')
+    @MessagePattern({ cmd: 'brand-list' })
     getOne(): Promise<Brand[]> {
         return this.brandService.getList();
     }
 
-    @MessagePattern('brand-one')
-    getList(id: number): Promise<Brand> {
-        return this.brandService.getOne({
-            id
-        });
+    @MessagePattern({ cmd: 'brand-one' })
+    getList(params: IBrandWhereGetParams): Promise<Brand> {
+        return this.brandService.getOne(params);
     }
+    
 }

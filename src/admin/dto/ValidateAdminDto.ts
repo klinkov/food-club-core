@@ -1,7 +1,7 @@
 import { IsString, IsEmail } from "class-validator";
 
 export class ValidateAdminDto {
-    @IsEmail()
+    @IsString()
     email: string;
 
     @IsString()

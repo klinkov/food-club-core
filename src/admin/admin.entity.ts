@@ -1,4 +1,5 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
+import { Exclude } from 'class-transformer';
 
 @Entity()
 export class Admin {
@@ -14,6 +15,7 @@ export class Admin {
     @Column()
     email: string;
 
+    @Exclude()
     @Column()
     password: string;
 }

@@ -7,6 +7,7 @@ import { Manager } from './manager.entity';
 @Module({
   imports: [TypeOrmModule.forFeature([Manager])],
   providers: [ManagerService],
-  controllers: [ManagerController]
+  controllers: [ManagerController],
+  exports: [ManagerService]
 })
 export class ManagerModule {}

@@ -15,6 +15,6 @@ export default (): any => ({
 		"database": process.env.DB_NAME,
 		"entities": [path.join(__dirname, "../**/*.entity{.ts,.js}"), path.join(__dirname, "../**/**/*.entity{.ts,.js}")],
 		"synchronize": true,
-		"keepConnectionAlive": true
+		// "keepConnectionAlive": true
 	},
 });

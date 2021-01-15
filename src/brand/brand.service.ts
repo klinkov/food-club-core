@@ -4,6 +4,7 @@ import { Repository } from 'typeorm';
 import { Brand } from './brand.entity';
 import { CreateBrandDto } from './dto/CreateBrandDto';
 import { EditBrandDto } from './dto/EditBrandDto';
+import { IBrandWhereGetParams } from './interfaces/IBrandWhereParams';
 
 
 @Injectable()
@@ -29,7 +30,14 @@ export class BrandService {
         return this.brandRepository.find();
     }
 
-    getOne(where: any): Promise<Brand> {
-        return this.brandRepository.findOne(where);
+    getOne({ id, relations }: IBrandWhereGetParams): Promise<Brand> {
+        return this.brandRepository.findOne(
+            {
+                where: {
+                    id
+                },
+                relations
+            }
+        );
     }
 }

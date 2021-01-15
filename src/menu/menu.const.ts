@@ -1,0 +1,1 @@
+export const ALLOWED_WHERE_DISH_PROPS = ['placeId', 'typeId', 'categoryId'];

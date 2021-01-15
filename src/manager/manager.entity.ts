@@ -23,7 +23,7 @@ export class Manager {
     @Column()
     password: string;
 
-    @Column()
+    @Column({ nullable: true })
     brandId: number;
 
     @ManyToOne(

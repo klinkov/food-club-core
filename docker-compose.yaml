@@ -6,10 +6,19 @@ services:
         ports:
             - "27017:27017"
     
+    # postgres:
+    #     image: 'postgres:9.5.3'
+    #     ports:
+    #     - '127.0.0.1:5432:5432'
     postgres:
-        image: 'postgres:9.5.3'
+        image: 'kartoza/postgis:11.0-2.5'
         ports:
-        - '127.0.0.1:5432:5432'
+            - '127.0.0.1:5432:5432'
+        environment:
+            - POSTGRES_DB=food-club
+            - POSTGRES_USER=admin    
+            - POSTGRES_PASS=admin      
+            - POSTGRES_DBNAME=food-club  
     
     redis:
         image: 'redis:3.2.0'

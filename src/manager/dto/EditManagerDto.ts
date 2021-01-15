@@ -6,17 +6,21 @@ export class EditManagerDto {
 
     @IsOptional()
     @IsString()
-    firstName: string;
+    firstName?: string;
 
     @IsOptional()
     @IsString()
-    lastName: string;
+    lastName?: string;
 
     @IsOptional()
     @IsString()
-    phoneNumber: string;
+    phoneNumber?: string;
 
     @IsOptional()
     @IsEmail()
-    email: string;
+    email?: string;
+
+    @IsOptional()
+    @IsNumber()
+    brandId?: number;
 }

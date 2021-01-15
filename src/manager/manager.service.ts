@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Manager } from './manager.entity';
-import { Repository } from 'typeorm';
+import { Repository, DeleteResult } from 'typeorm';
 import { CreateManagerDto } from './dto/CreateManagerDto';
 import { EditManagerDto } from './dto/EditManagerDto';
 import { getPasswordHash } from '../core/utils';
@@ -11,7 +11,7 @@ export class ManagerService {
     constructor(
         @InjectRepository(Manager)
         private managerRepository: Repository<Manager>,
-    ) { }
+    ) {}
 
     create(data: CreateManagerDto): Promise<Manager> {
         const manager = new Manager();
@@ -35,5 +35,13 @@ export class ManagerService {
 
     getOne(where: any): Promise<Manager> {
         return this.managerRepository.findOne(where);
+    }
+
+    validate(manager: Manager, password: string): boolean {
+        return manager.password === getPasswordHash(password);
+    }
+
+    remove(id: number): Promise<DeleteResult> {
+        return this.managerRepository.delete({ id });
     }
 }

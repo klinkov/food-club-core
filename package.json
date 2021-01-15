@@ -10,7 +10,7 @@
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "start": "nest start",
-    "start:dev": "DB_NAME=food-club nest start --watch",
+    "start:dev": "REDIS_NAME=food-club DB_USERNAME=admin DB_PASSWORD=admin DB_NAME=food-club nest start --watch",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/main",
     "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
@@ -30,6 +30,7 @@
     "@nestjs/typeorm": "^7.1.5",
     "class-transformer": "^0.3.1",
     "class-validator": "^0.12.2",
+    "geojson": "^0.5.0",
     "mongoose": "^5.10.15",
     "mongoose-deep-populate": "^3.2.0",
     "pg": "^8.5.1",
@@ -37,7 +38,7 @@
     "reflect-metadata": "^0.1.13",
     "rimraf": "^3.0.2",
     "rxjs": "^6.5.4",
-    "typeorm": "^0.2.29"
+    "typeorm": "0.2.25"
   },
   "devDependencies": {
     "@nestjs/cli": "^7.0.0",
