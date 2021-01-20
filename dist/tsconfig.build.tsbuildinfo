@@ -4802,12 +4802,12 @@
         "affectsGlobalScope": false
       },
       "../src/core/configuration.ts": {
-        "version": "8135d48d2b702c8c6386b700c5e32a9e861191296bc6707ed60e3df9bfff7d1e",
+        "version": "211d434a507b561d1e68d99ae3592ac18553c78db22006d3dac7c185e3096a1d",
         "signature": "f10413864c4ba945b8f16e97a2d0ac98b5fa62c7803dc899e0fd8257c8420213",
         "affectsGlobalScope": false
       },
       "../src/app.module.ts": {
-        "version": "a175a273dc1de44542a99f5b57f75b04fc913ffee7761896aec3eca2ab0de3b6",
+        "version": "61195d42e53ef103f8e37694747c84c9dc4aea6f8ecb2f2df3cbe6da8a4f3aa8",
         "signature": "b82491e2990291580288c5602d4c017238977749d52b17391f0e45d9a29be644",
         "affectsGlobalScope": false
       },

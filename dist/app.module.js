@@ -9,7 +9,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AppModule = void 0;
 const common_1 = require("@nestjs/common");
 const config_1 = require("@nestjs/config");
-const mongoose_1 = require("@nestjs/mongoose");
 const typeorm_1 = require("@nestjs/typeorm");
 const app_controller_1 = require("./app.controller");
 const app_service_1 = require("./app.service");
@@ -37,14 +36,6 @@ AppModule = __decorate([
             config_1.ConfigModule.forRoot({
                 load: [configuration_1.default],
                 isGlobal: true,
-            }),
-            mongoose_1.MongooseModule.forRootAsync({
-                useFactory: (configService) => {
-                    return {
-                        uri: configService.get('MONGO_URL')
-                    };
-                },
-                inject: [config_1.ConfigService]
             }),
             typeorm_1.TypeOrmModule.forRootAsync({
                 useFactory: (configService) => configService.get('POSTGRES'),

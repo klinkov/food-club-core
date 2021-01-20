@@ -4,7 +4,8 @@ const path = require("path");
 exports.default = () => ({
     REDIS: {
         url: process.env.REDIS_URL,
-        name: process.env.REDIS_NAME
+        name: process.env.REDIS_NAME,
+        password: process.env.REDIS_PASSWORD
     },
     MONGO_URL: 'mongodb://localhost/food-club',
     POSTGRES: {

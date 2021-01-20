@@ -28,14 +28,6 @@ import configuration from './core/configuration';
       load: [configuration],
       isGlobal: true,
     }),
-    MongooseModule.forRootAsync({
-      useFactory: (configService: ConfigService) => {
-        return {
-          uri: configService.get('MONGO_URL')
-        }
-      },
-      inject: [ConfigService]
-    }),
     TypeOrmModule.forRootAsync({
       useFactory: (configService: ConfigService) => configService.get('POSTGRES'),
       inject: [ConfigService]
