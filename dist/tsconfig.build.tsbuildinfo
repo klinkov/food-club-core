@@ -2897,7 +2897,7 @@
         "affectsGlobalScope": false
       },
       "../src/placement/entities/country.entity.ts": {
-        "version": "06197b1ddc6e415db9550b9f80efbc17f2210262c1abf07a91704e8c0b1d90f4",
+        "version": "4fb49ea0b42698d960b4bce54209fbe1feb986dda744035d9548eea46262d8cf",
         "signature": "f0af03ab5a2cc539a8382207b6cfd448a595f2f73f07bd13e7d636c4b789a115",
         "affectsGlobalScope": false
       },
@@ -2997,8 +2997,8 @@
         "affectsGlobalScope": false
       },
       "../src/place/place.entity.ts": {
-        "version": "870cabbbcfd8985ec14ded6cb1939ea2ef995a0d8790d6930a706f0559e9ef5a",
-        "signature": "cfcc3c3f9cc325e524a901f76b828ed803c29a401de5e219e05319212f8cc45d",
+        "version": "aa8588263671eb26fa6b76afb8df5cb87abd3d216e60b3c97a9a9ff6136e1a33",
+        "signature": "d5682d806dece76512541eeed4d70af8408aecd3b738badf64d1c8dd384053b0",
         "affectsGlobalScope": false
       },
       "../node_modules/class-validator/types/validation/validationerror.d.ts": {
@@ -4237,7 +4237,7 @@
         "affectsGlobalScope": false
       },
       "../src/place/place.controller.ts": {
-        "version": "bfd5acc699fdccc3c3d1d6b2177a15986444573a3825108adc9fd8b5fb423b74",
+        "version": "990e65f1783240d505e7f83e54c20dc16555f9ef6654be9eaa65930e95dbdc34",
         "signature": "7e86915efb2a84001df4e1f8182fa473205dc7f3f7c0b55fb4312f4764ac6105",
         "affectsGlobalScope": false
       },

@@ -104,7 +104,7 @@ __decorate([
 __decorate([
     typeorm_1.ManyToOne(() => country_entity_1.Country, c => c.places),
     __metadata("design:type", Array)
-], Place.prototype, "countries", void 0);
+], Place.prototype, "country", void 0);
 __decorate([
     typeorm_1.Column(),
     __metadata("design:type", Number)

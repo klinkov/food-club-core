@@ -28,7 +28,7 @@ __decorate([
     __metadata("design:type", Array)
 ], Country.prototype, "regions", void 0);
 __decorate([
-    typeorm_1.OneToMany(() => place_entity_1.Place, d => d.countries),
+    typeorm_1.OneToMany(() => place_entity_1.Place, d => d.country),
     __metadata("design:type", Array)
 ], Country.prototype, "places", void 0);
 Country = __decorate([

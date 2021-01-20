@@ -18,7 +18,7 @@ export class Country {
 
     @OneToMany(
         () => Place,
-        d => d.countries,
+        d => d.country,
     )
     places: Region[];
 }

@@ -89,7 +89,7 @@ export class Place {
         () => Country,
         c => c.places
     )
-    countries: Country[];
+    country: Country[];
 
     @Column()
     regionId: number;

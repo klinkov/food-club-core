@@ -26,6 +26,7 @@ export class PlaceController {
 
     @MessagePattern({ cmd: 'place-list' })
     getList(where: any): Promise<Place[]> {
+        console.log(where);
         return this.placeService.getList(where);
     }
 

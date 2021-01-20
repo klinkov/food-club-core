@@ -29,7 +29,7 @@ export declare class Place {
     menuCategories: MenuCategory[];
     stocks: Stock[];
     countryId: number;
-    countries: Country[];
+    country: Country[];
     regionId: number;
     region: Region;
     dishes: Dish[];
