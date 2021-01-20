@@ -9,7 +9,7 @@
     "prebuild": "rimraf dist",
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-    "start": "node dist/main.js",
+    "start": "node dist/main",
     "start:dev": "REDIS_NAME=food-club DB_HOST=captain.ivarina.com DB_USERNAME=postgis DB_PASSWORD=68aJPd72LycDs6H464oE DB_NAME=food-club nest start --watch",
     "start:dev-local": "REDIS_NAME=food-club DB_USERNAME=admin DB_PASSWORD=admin DB_NAME=food-club nest start --watch",
     "start:debug": "nest start --debug --watch",
