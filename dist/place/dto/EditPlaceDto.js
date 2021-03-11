@@ -92,5 +92,10 @@ __decorate([
     class_validator_1.IsOptional(),
     __metadata("design:type", Array)
 ], EditPlaceDto.prototype, "images", void 0);
+__decorate([
+    class_validator_1.IsOptional(),
+    class_validator_1.IsNumber(),
+    __metadata("design:type", Number)
+], EditPlaceDto.prototype, "integrationType", void 0);
 exports.EditPlaceDto = EditPlaceDto;
 //# sourceMappingURL=EditPlaceDto.js.map

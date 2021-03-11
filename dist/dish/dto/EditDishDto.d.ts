@@ -6,13 +6,14 @@ export declare class EditDishDto {
     isDelivery: boolean;
     url: string;
     weight: number;
-    rKeeperId: number;
+    externalId: string;
     price: number;
     typeId: number;
     placeId: number;
     categoryId: number;
     mainImage: string;
     images: string[];
+    isEditEnabled: boolean;
     typeId: number;
     tags: number[];
     toppings: number[];

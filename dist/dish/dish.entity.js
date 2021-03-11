@@ -18,7 +18,16 @@ const menu_category_entity_1 = require("../menu-category/menu-category.entity");
 const dish_topping_entity_1 = require("../dish-topping/dish-topping.entity");
 const dish_sauce_entity_1 = require("../dish-sauce/dish-sauce.entity");
 const dish_tag_entity_1 = require("../dish-tag/dish-tag.entity");
-let Dish = Dish_1 = class Dish {
+const HashEntity_1 = require("../core/entites/HashEntity");
+let Dish = Dish_1 = class Dish extends HashEntity_1.HashEntity {
+    getDataToHash() {
+        return {
+            name: this.name,
+            description: this.description,
+            price: this.price,
+            isActive: this.isActive
+        };
+    }
 };
 __decorate([
     typeorm_1.PrimaryGeneratedColumn(),
@@ -33,6 +42,10 @@ __decorate([
     __metadata("design:type", String)
 ], Dish.prototype, "description", void 0);
 __decorate([
+    typeorm_1.Column({ nullable: true }),
+    __metadata("design:type", String)
+], Dish.prototype, "externalId", void 0);
+__decorate([
     typeorm_1.Column(),
     __metadata("design:type", Boolean)
 ], Dish.prototype, "isActive", void 0);
@@ -40,10 +53,6 @@ __decorate([
     typeorm_1.Column({ type: 'float4' }),
     __metadata("design:type", Number)
 ], Dish.prototype, "weight", void 0);
-__decorate([
-    typeorm_1.Column({ nullable: true }),
-    __metadata("design:type", Number)
-], Dish.prototype, "rKeeperId", void 0);
 __decorate([
     typeorm_1.Column(),
     __metadata("design:type", Number)
@@ -100,6 +109,10 @@ __decorate([
     typeorm_1.JoinTable(),
     __metadata("design:type", Array)
 ], Dish.prototype, "tags", void 0);
+__decorate([
+    typeorm_1.Column({ default: true }),
+    __metadata("design:type", Boolean)
+], Dish.prototype, "isEditEnabled", void 0);
 Dish = Dish_1 = __decorate([
     typeorm_1.Entity()
 ], Dish);

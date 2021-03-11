@@ -30,11 +30,6 @@ __decorate([
     __metadata("design:type", Number)
 ], CreateDishDto.prototype, "weight", void 0);
 __decorate([
-    class_validator_1.IsOptional(),
-    class_validator_1.IsNumber(),
-    __metadata("design:type", Number)
-], CreateDishDto.prototype, "rKeeperId", void 0);
-__decorate([
     class_validator_1.IsNumber(),
     __metadata("design:type", Number)
 ], CreateDishDto.prototype, "price", void 0);
@@ -50,6 +45,16 @@ __decorate([
     class_validator_1.IsNumber(),
     __metadata("design:type", Number)
 ], CreateDishDto.prototype, "typeId", void 0);
+__decorate([
+    class_validator_1.IsBoolean(),
+    class_validator_1.IsOptional(),
+    __metadata("design:type", Boolean)
+], CreateDishDto.prototype, "isEditEnabled", void 0);
+__decorate([
+    class_validator_1.IsOptional(),
+    class_validator_1.IsString(),
+    __metadata("design:type", String)
+], CreateDishDto.prototype, "externalId", void 0);
 __decorate([
     class_validator_1.IsNumber(),
     __metadata("design:type", Number)

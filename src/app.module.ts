@@ -1,6 +1,5 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
-import { MongooseModule } from '@nestjs/mongoose';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
@@ -20,6 +19,8 @@ import { DishSauceModule } from './dish-sauce/dish-sauce.module';
 import { DishTagModule } from './dish-tag/dish-tag.module';
 import { ClientModule } from './client/client.module';
 import { DeviceModule } from './device/device.module';
+import { IntegrationModule } from './integration/integration.module';
+import { IikoIntegrationModule } from './iiko-integration/iiko-integration.module';
 import configuration from './core/configuration';
 
 @Module({
@@ -47,7 +48,9 @@ import configuration from './core/configuration';
     DishSauceModule,
     DishTagModule,
     ClientModule,
-    DeviceModule
+    DeviceModule,
+    IntegrationModule,
+    IikoIntegrationModule
   ],
   controllers: [AppController],
   providers: [AppService],

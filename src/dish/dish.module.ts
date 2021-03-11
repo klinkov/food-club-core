@@ -7,6 +7,7 @@ import { DishRepository } from './dish.repository';
 @Module({
   imports: [TypeOrmModule.forFeature([DishRepository])],
   providers: [DishService],
-  controllers: [DishController]
+  controllers: [DishController],
+  exports: [DishService]
 })
-export class DishModule {}
+export class DishModule { }

@@ -28,7 +28,6 @@ let PlaceController = class PlaceController {
         return this.placeService.edit(data);
     }
     getList(where) {
-        console.log(where);
         return this.placeService.getList(where);
     }
     async getOne({ id }) {

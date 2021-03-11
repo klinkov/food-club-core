@@ -6,7 +6,7 @@ export class EditPlaceDto {
 
     @IsString()
     @IsOptional()
-    name: string;
+    name: string;     
 
     @IsBoolean()
     @IsOptional()
@@ -63,4 +63,8 @@ export class EditPlaceDto {
     @IsArray()
     @IsOptional()
     images: string[];
+
+    @IsOptional()
+    @IsNumber()
+    integrationType: number;
 }

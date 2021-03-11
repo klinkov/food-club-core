@@ -9,6 +9,7 @@ import { Dish } from 'src/dish/dish.entity';
 import { Stock } from 'src/stock/stock.entity';
 import { DishTopping } from 'src/dish-topping/dish-topping.entity';
 import { DishSauce } from 'src/dish-sauce/dish-sauce.entity';
+import { INTEGRATION_SYSTEM_TYPE, INTEGRATION_SCHEDULE_TYPE } from 'src/core/constants';
 export declare class Place {
     id: number;
     name: string;
@@ -20,6 +21,8 @@ export declare class Place {
     minimumOrderValue: number;
     isDelivery: boolean;
     address: string;
+    integrationType: INTEGRATION_SYSTEM_TYPE;
+    integrationScheduleType: INTEGRATION_SCHEDULE_TYPE;
     typeId: number;
     type: PlaceType;
     brandId: number;

@@ -10,6 +10,7 @@ import { Dish } from 'src/dish/dish.entity';
 import { Stock } from 'src/stock/stock.entity';
 import { DishTopping } from 'src/dish-topping/dish-topping.entity';
 import { DishSauce } from 'src/dish-sauce/dish-sauce.entity';
+import { INTEGRATION_SYSTEM_TYPE, INTEGRATION_SCHEDULE_TYPE } from 'src/core/constants';
 
 @Entity()
 export class Place {
@@ -42,6 +43,12 @@ export class Place {
 
     @Column()
     address: string;
+
+    @Column({ default: INTEGRATION_SYSTEM_TYPE.NONE })
+    integrationType: INTEGRATION_SYSTEM_TYPE;
+
+    @Column({ default: INTEGRATION_SCHEDULE_TYPE.NONE })
+    integrationScheduleType: INTEGRATION_SCHEDULE_TYPE;
 
     @Column()
     typeId: number;
@@ -124,7 +131,7 @@ export class Place {
     @Column("text", { array: true, default: {} })
     images: string[];
 
-    @Column({ default: ''})
+    @Column({ default: '' })
     mainImage: string;
 }
 

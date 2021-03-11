@@ -43,6 +43,9 @@ export class CreatePlaceDto {
     @IsNumber()
     brandId: number;
 
+    @IsNumber()
+    integrationType: number;
+
     @IsArray()
     coordinates: number[];
 

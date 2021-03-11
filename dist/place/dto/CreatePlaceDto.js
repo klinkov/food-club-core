@@ -70,6 +70,10 @@ __decorate([
     __metadata("design:type", Number)
 ], CreatePlaceDto.prototype, "brandId", void 0);
 __decorate([
+    class_validator_1.IsNumber(),
+    __metadata("design:type", Number)
+], CreatePlaceDto.prototype, "integrationType", void 0);
+__decorate([
     class_validator_1.IsArray(),
     __metadata("design:type", Array)
 ], CreatePlaceDto.prototype, "coordinates", void 0);

@@ -13,6 +13,7 @@ export declare class CreatePlaceDto {
     regionId: number;
     cityId: number;
     brandId: number;
+    integrationType: number;
     coordinates: number[];
     mainImage: string;
     images: string[];

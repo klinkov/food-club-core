@@ -3,11 +3,12 @@ export declare class CreateDishDto {
     description: string;
     isActive: boolean;
     weight: number;
-    rKeeperId: number;
     price: number;
     mainImage: string;
     images: string[];
     typeId: number;
+    isEditEnabled: boolean;
+    externalId: string;
     placeId: number;
     categoryId: number;
     toppings: number[];

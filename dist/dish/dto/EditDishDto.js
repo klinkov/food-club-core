@@ -50,9 +50,9 @@ __decorate([
 ], EditDishDto.prototype, "weight", void 0);
 __decorate([
     class_validator_1.IsOptional(),
-    class_validator_1.IsNumber(),
-    __metadata("design:type", Number)
-], EditDishDto.prototype, "rKeeperId", void 0);
+    class_validator_1.IsString(),
+    __metadata("design:type", String)
+], EditDishDto.prototype, "externalId", void 0);
 __decorate([
     class_validator_1.IsOptional(),
     class_validator_1.IsNumber(),
@@ -82,6 +82,11 @@ __decorate([
     class_validator_1.IsOptional(),
     __metadata("design:type", Array)
 ], EditDishDto.prototype, "images", void 0);
+__decorate([
+    class_validator_1.IsBoolean(),
+    class_validator_1.IsOptional(),
+    __metadata("design:type", Boolean)
+], EditDishDto.prototype, "isEditEnabled", void 0);
 __decorate([
     class_validator_1.IsNumber(),
     __metadata("design:type", Number)

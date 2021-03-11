@@ -27,6 +27,8 @@ const dish_sauce_module_1 = require("./dish-sauce/dish-sauce.module");
 const dish_tag_module_1 = require("./dish-tag/dish-tag.module");
 const client_module_1 = require("./client/client.module");
 const device_module_1 = require("./device/device.module");
+const integration_module_1 = require("./integration/integration.module");
+const iiko_integration_module_1 = require("./iiko-integration/iiko-integration.module");
 const configuration_1 = require("./core/configuration");
 let AppModule = class AppModule {
 };
@@ -55,7 +57,9 @@ AppModule = __decorate([
             dish_sauce_module_1.DishSauceModule,
             dish_tag_module_1.DishTagModule,
             client_module_1.ClientModule,
-            device_module_1.DeviceModule
+            device_module_1.DeviceModule,
+            integration_module_1.IntegrationModule,
+            iiko_integration_module_1.IikoIntegrationModule
         ],
         controllers: [app_controller_1.AppController],
         providers: [app_service_1.AppService],

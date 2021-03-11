@@ -15,4 +15,5 @@ export declare class EditPlaceDto {
     coordinates: number[];
     mainImage: string;
     images: string[];
+    integrationType: number;
 }

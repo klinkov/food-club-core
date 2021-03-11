@@ -29,8 +29,8 @@ export class EditDishDto {
     weight: number;
 
     @IsOptional()
-    @IsNumber()
-    rKeeperId: number;
+    @IsString()
+    externalId: string;
 
     @IsOptional()
     @IsNumber()
@@ -54,6 +54,10 @@ export class EditDishDto {
     @IsArray()
     @IsOptional()
     images: string[];
+
+    @IsBoolean()
+    @IsOptional()
+    isEditEnabled: boolean;
 
     @IsNumber()
     typeId: number;

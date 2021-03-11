@@ -13,10 +13,6 @@ export class CreateDishDto {
     @IsNumber()
     weight: number;
 
-    @IsOptional()
-    @IsNumber()
-    rKeeperId: number;
-
     @IsNumber()
     price: number;
 
@@ -28,6 +24,14 @@ export class CreateDishDto {
 
     @IsNumber()
     typeId: number;
+
+    @IsBoolean()
+    @IsOptional()
+    isEditEnabled: boolean;
+
+    @IsOptional()
+    @IsString()
+    externalId: string;
 
     @IsNumber()
     placeId: number;

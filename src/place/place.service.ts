@@ -13,7 +13,7 @@ export class PlaceService {
         private placeRepository: PlaceRepository
     ) { }
 
-    create({ coordinates, ...data}: CreatePlaceDto): Promise<Place> {
+    create({ coordinates, ...data }: CreatePlaceDto): Promise<Place> {
         return this.placeRepository.add({
             location: {
                 type: 'Point',
@@ -23,9 +23,9 @@ export class PlaceService {
         });
     }
 
-    async edit({ id,  coordinates, ...data}: EditPlaceDto): Promise<Place> {
+    async edit({ id, coordinates, ...data }: EditPlaceDto): Promise<Place> {
         let params = {}
-        if(coordinates){
+        if (coordinates) {
             params = {
                 location: {
                     type: 'Point',
@@ -33,7 +33,7 @@ export class PlaceService {
                 }
             }
         }
-       
+
         return this.placeRepository.edit(id, {
             ...params,
             ...data

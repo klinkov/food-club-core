@@ -23,6 +23,7 @@ const dish_entity_1 = require("../dish/dish.entity");
 const stock_entity_1 = require("../stock/stock.entity");
 const dish_topping_entity_1 = require("../dish-topping/dish-topping.entity");
 const dish_sauce_entity_1 = require("../dish-sauce/dish-sauce.entity");
+const constants_1 = require("../core/constants");
 let Place = class Place {
 };
 __decorate([
@@ -65,6 +66,14 @@ __decorate([
     typeorm_1.Column(),
     __metadata("design:type", String)
 ], Place.prototype, "address", void 0);
+__decorate([
+    typeorm_1.Column({ default: constants_1.INTEGRATION_SYSTEM_TYPE.NONE }),
+    __metadata("design:type", Number)
+], Place.prototype, "integrationType", void 0);
+__decorate([
+    typeorm_1.Column({ default: constants_1.INTEGRATION_SCHEDULE_TYPE.NONE }),
+    __metadata("design:type", Number)
+], Place.prototype, "integrationScheduleType", void 0);
 __decorate([
     typeorm_1.Column(),
     __metadata("design:type", Number)

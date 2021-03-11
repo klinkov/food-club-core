@@ -12,13 +12,15 @@ const typeorm_1 = require("@nestjs/typeorm");
 const place_service_1 = require("./place.service");
 const place_controller_1 = require("./place.controller");
 const place_repository_1 = require("./place.repository");
+const integration_module_1 = require("../integration/integration.module");
 let PlaceModule = class PlaceModule {
 };
 PlaceModule = __decorate([
     common_1.Module({
-        imports: [typeorm_1.TypeOrmModule.forFeature([place_repository_1.PlaceRepository])],
+        imports: [common_1.forwardRef(() => integration_module_1.IntegrationModule), typeorm_1.TypeOrmModule.forFeature([place_repository_1.PlaceRepository])],
         providers: [place_service_1.PlaceService],
-        controllers: [place_controller_1.PlaceController]
+        controllers: [place_controller_1.PlaceController],
+        exports: [place_service_1.PlaceService]
     })
 ], PlaceModule);
 exports.PlaceModule = PlaceModule;

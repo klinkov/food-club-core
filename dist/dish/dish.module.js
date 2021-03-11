@@ -18,7 +18,8 @@ DishModule = __decorate([
     common_1.Module({
         imports: [typeorm_1.TypeOrmModule.forFeature([dish_repository_1.DishRepository])],
         providers: [dish_service_1.DishService],
-        controllers: [dish_controller_1.DishController]
+        controllers: [dish_controller_1.DishController],
+        exports: [dish_service_1.DishService]
     })
 ], DishModule);
 exports.DishModule = DishModule;
