@@ -42,7 +42,7 @@ export class CreatePlaceDto {
 
     @IsNumber()
     brandId: number;
-
+    // 
     @IsOptional()
     @IsNumber()
     integrationType: number;
