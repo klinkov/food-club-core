@@ -12,6 +12,7 @@ let AllExceptionsFilter = class AllExceptionsFilter {
     catch(exception, host) {
         const ctx = host.switchToHttp();
         const response = ctx.getResponse();
+        console.log(exception);
         let status = 500, message = 'Server error', logMessage = exception.stack;
         if (exception instanceof common_1.HttpException) {
             status = exception.getStatus();

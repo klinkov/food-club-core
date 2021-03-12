@@ -12,6 +12,8 @@ export class AllExceptionsFilter implements ExceptionFilter {
 		const ctx = host.switchToHttp();
 		const response = ctx.getResponse();
 
+		console.log(exception);
+
 		let status = 500, message = 'Server error', logMessage = exception.stack;
 		if (exception instanceof HttpException) {
 			status = exception.getStatus();

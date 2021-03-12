@@ -4767,7 +4767,7 @@
         "affectsGlobalScope": false
       },
       "../src/core/filters/exception.ts": {
-        "version": "752d33b4f1cd59da92a925d546486f6a38973f0c5b6d6a858c90a21f0617d205",
+        "version": "3527424b7150e40661b60df3685107f36ec4b12a0e6c1c7fa2e8c3c05b01d8a3",
         "signature": "9e2f5876f45ae5ee3e95092215a43689aef66a786b65730f5ccc413b81c6793a",
         "affectsGlobalScope": false
       },
