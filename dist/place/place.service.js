@@ -51,7 +51,12 @@ let PlaceService = class PlaceService {
         return this.placeRepository.edit(id, Object.assign(Object.assign({}, params), data));
     }
     getList(where) {
-        return this.placeRepository.find(where);
+        return this.placeRepository.getList(where, [], {
+            order: {
+                column: 'name',
+                type: 'ASC'
+            }
+        });
     }
     getOne(where) {
         return this.placeRepository.findOne(where);

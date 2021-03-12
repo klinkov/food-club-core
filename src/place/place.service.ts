@@ -42,7 +42,12 @@ export class PlaceService {
     }
 
     getList(where: any): Promise<Place[]> {
-        return this.placeRepository.find(where);
+        return this.placeRepository.getList(where, [], {
+            order: {
+                column: 'name',
+                type: 'ASC'
+            }
+        });
     }
 
     getOne(where: any): Promise<Place> {
