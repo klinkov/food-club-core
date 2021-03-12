@@ -1,4 +1,4 @@
-import { IsString, IsBoolean, IsEmail, IsArray, IsNumber } from 'class-validator';
+import { IsString, IsBoolean, IsOptional, IsEmail, IsArray, IsNumber } from 'class-validator';
 
 export class CreatePlaceDto {
     @IsString()
@@ -43,6 +43,7 @@ export class CreatePlaceDto {
     @IsNumber()
     brandId: number;
 
+    @IsOptional()
     @IsNumber()
     integrationType: number;
 
