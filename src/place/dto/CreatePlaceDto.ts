@@ -22,6 +22,7 @@ export class CreatePlaceDto {
     @IsString()
     homePage: string;
 
+    @IsOptional()
     @IsNumber()
     minimumOrderValue: number;
 
