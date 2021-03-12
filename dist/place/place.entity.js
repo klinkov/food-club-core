@@ -35,15 +35,15 @@ __decorate([
     __metadata("design:type", String)
 ], Place.prototype, "name", void 0);
 __decorate([
-    typeorm_1.Column(),
+    typeorm_1.Column({ default: false }),
     __metadata("design:type", Boolean)
 ], Place.prototype, "isActive", void 0);
 __decorate([
-    typeorm_1.Column(),
+    typeorm_1.Column({ default: false }),
     __metadata("design:type", Boolean)
 ], Place.prototype, "isOrderAllowed", void 0);
 __decorate([
-    typeorm_1.Column(),
+    typeorm_1.Column({ nullable: true }),
     __metadata("design:type", String)
 ], Place.prototype, "email", void 0);
 __decorate([
@@ -55,11 +55,11 @@ __decorate([
     __metadata("design:type", String)
 ], Place.prototype, "homePage", void 0);
 __decorate([
-    typeorm_1.Column(),
+    typeorm_1.Column({ nullable: true }),
     __metadata("design:type", Number)
 ], Place.prototype, "minimumOrderValue", void 0);
 __decorate([
-    typeorm_1.Column(),
+    typeorm_1.Column({ default: false }),
     __metadata("design:type", Boolean)
 ], Place.prototype, "isDelivery", void 0);
 __decorate([
@@ -143,7 +143,7 @@ __decorate([
     __metadata("design:type", Array)
 ], Place.prototype, "images", void 0);
 __decorate([
-    typeorm_1.Column({ default: '' }),
+    typeorm_1.Column({ default: '', nullable: true }),
     __metadata("design:type", String)
 ], Place.prototype, "mainImage", void 0);
 Place = __decorate([

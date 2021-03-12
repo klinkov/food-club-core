@@ -4,12 +4,15 @@ export class CreatePlaceDto {
     @IsString()
     name: string;
 
+    @IsOptional()
     @IsBoolean()
     isActive: boolean;
 
+    @IsOptional()
     @IsBoolean()
     isOrderAllowed: boolean;
 
+    @IsOptional()
     @IsEmail()
     email: string;
 
@@ -50,9 +53,11 @@ export class CreatePlaceDto {
     @IsArray()
     coordinates: number[];
 
+    @IsOptional()
     @IsString()
     mainImage: string;
 
+    @IsOptional()
     @IsArray()
     images: string[];
 }

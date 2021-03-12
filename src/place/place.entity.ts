@@ -20,13 +20,13 @@ export class Place {
     @Column()
     name: string;
 
-    @Column()
+    @Column({ default: false })
     isActive: boolean;
 
-    @Column()
+    @Column({ default: false })
     isOrderAllowed: boolean;
 
-    @Column()
+    @Column({ nullable: true })
     email: string;
 
     @Column()
@@ -35,10 +35,10 @@ export class Place {
     @Column()
     homePage: string;
 
-    @Column()
+    @Column({ nullable: true })
     minimumOrderValue: number;
 
-    @Column()
+    @Column({ default: false })
     isDelivery: boolean;
 
     @Column()
@@ -131,7 +131,7 @@ export class Place {
     @Column("text", { array: true, default: {} })
     images: string[];
 
-    @Column({ default: '' })
+    @Column({ default: '', nullable: true})
     mainImage: string;
 }
 

@@ -18,14 +18,17 @@ __decorate([
     __metadata("design:type", String)
 ], CreatePlaceDto.prototype, "name", void 0);
 __decorate([
+    class_validator_1.IsOptional(),
     class_validator_1.IsBoolean(),
     __metadata("design:type", Boolean)
 ], CreatePlaceDto.prototype, "isActive", void 0);
 __decorate([
+    class_validator_1.IsOptional(),
     class_validator_1.IsBoolean(),
     __metadata("design:type", Boolean)
 ], CreatePlaceDto.prototype, "isOrderAllowed", void 0);
 __decorate([
+    class_validator_1.IsOptional(),
     class_validator_1.IsEmail(),
     __metadata("design:type", String)
 ], CreatePlaceDto.prototype, "email", void 0);
@@ -79,10 +82,12 @@ __decorate([
     __metadata("design:type", Array)
 ], CreatePlaceDto.prototype, "coordinates", void 0);
 __decorate([
+    class_validator_1.IsOptional(),
     class_validator_1.IsString(),
     __metadata("design:type", String)
 ], CreatePlaceDto.prototype, "mainImage", void 0);
 __decorate([
+    class_validator_1.IsOptional(),
     class_validator_1.IsArray(),
     __metadata("design:type", Array)
 ], CreatePlaceDto.prototype, "images", void 0);
