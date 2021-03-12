@@ -5,7 +5,7 @@ import { MenuCategory } from '../menu-category/menu-category.entity';
 import { DishTopping } from 'src/dish-topping/dish-topping.entity';
 import { DishSauce } from 'src/dish-sauce/dish-sauce.entity';
 import { DishTag } from 'src/dish-tag/dish-tag.entity';
-import { HashEntity } from 'src/core/entites/HashEntity';
+import { HashEntity } from '../core/entites/HashEntity';
 
 @Entity()
 export class Dish extends HashEntity {

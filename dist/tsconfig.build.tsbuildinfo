@@ -2642,8 +2642,8 @@
         "affectsGlobalScope": false
       },
       "../src/dish/dish.entity.ts": {
-        "version": "9659b72c961aa24bab4268f1dd05a742b1ac4b4cd5dac037f7bc1e19c3a3fc87",
-        "signature": "7d5ba90203c869773ca223bd72b7979b4ef734bccd94f3e7ebb2681a78aa34ed",
+        "version": "327262febe7ddf86123e88f2c0467afee09fd8d7a1f9090617474e7eaee26cbd",
+        "signature": "60806286a84882ae15fa0ca8019d709534352a7d0befa759f8c2d82ea96bedeb",
         "affectsGlobalScope": false
       },
       "../src/dish-type/dish-type.entity.ts": {
