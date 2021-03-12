@@ -31,6 +31,7 @@ let PlaceService = class PlaceService {
     }
     create(_a) {
         var { coordinates } = _a, data = __rest(_a, ["coordinates"]);
+        console.log(data, coordinates);
         return this.placeRepository.add(Object.assign({ location: {
                 type: 'Point',
                 coordinates

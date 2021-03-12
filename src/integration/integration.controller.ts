@@ -15,7 +15,6 @@ export class IntegrationController {
 
     @MessagePattern({ cmd: 'place-integration-run' })
     async integration(id: number): Promise<void> {
-        console.log('sds');
         const isSuccess = await this.integrationService.updateMenu(id);
         return;
     }

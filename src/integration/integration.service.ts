@@ -40,7 +40,6 @@ export class IntegrationService {
             return true;
         }
         catch (err) {
-            console.log(err);
             return false;
         }
     }
