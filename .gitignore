@@ -1,7 +1,7 @@
 # compiled output
 /node_modules
 /.history/
-/dist
+# /dist
 
 # Logs
 logs
