@@ -14,7 +14,6 @@ export class PlaceService {
     ) { }
 
     create({ coordinates, ...data }: CreatePlaceDto): Promise<Place> {
-        console.log(data, coordinates);
         return this.placeRepository.add({
             location: {
                 type: 'Point',
