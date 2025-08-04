@@ -15,10 +15,10 @@ services:
         ports:
             - '127.0.0.1:5432:5432'
         environment:
-            - POSTGRES_DB=food-club
-            - POSTGRES_USER=admin    
-            - POSTGRES_PASS=admin      
-            - POSTGRES_DBNAME=food-club  
+            - POSTGRES_DB={$POSTGRES_DB}
+            - POSTGRES_USER={POSTGRES_USER}
+            - POSTGRES_PASS={POSTGRES_PASS}
+            - POSTGRES_DBNAME={POSTGRES_DBNAME}
     
     redis:
         image: 'redis:3.2.0'
